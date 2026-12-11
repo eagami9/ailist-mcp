@@ -1,1 +1,42 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"Shared shopping, task and packing lists for AI agents, with Israeli supermarket price comparison.","name":"io.github.eagami9/ailist","remotes":[{"headers":[{"description":"Bearer <AIList API key from Settings, My API keys; Pro required>","isRequired":true,"isSecret":true,"name":"Authorization"}],"type":"streamable-http","url":"https://ai-list.app/mcp"}],"title":"AIList","version":"0.2.0","websiteUrl":"https://ai-list.app"}
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Shared shopping, task and packing lists for AI agents, with Israeli supermarket price comparison.",
+    "icons": [
+        {
+            "mimeType": "image/png",
+            "sizes": [
+                "512x512"
+            ],
+            "src": "https://ai-list.app/icons/icon-512.png"
+        },
+        {
+            "mimeType": "image/png",
+            "sizes": [
+                "192x192"
+            ],
+            "src": "https://ai-list.app/icons/icon-192.png"
+        }
+    ],
+    "name": "io.github.eagami9/ailist",
+    "remotes": [
+        {
+            "headers": [
+                {
+                    "description": "Bearer <AIList API key from Settings, My API keys; Pro required>",
+                    "isRequired": true,
+                    "isSecret": true,
+                    "name": "Authorization"
+                }
+            ],
+            "type": "streamable-http",
+            "url": "https://ai-list.app/mcp"
+        }
+    ],
+    "repository": {
+        "source": "github",
+        "url": "https://github.com/eagami9/ailist-mcp"
+    },
+    "title": "AIList",
+    "version": "0.2.1",
+    "websiteUrl": "https://ai-list.app"
+}
