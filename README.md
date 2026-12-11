@@ -8,7 +8,7 @@ This repository is documentation only. The MCP server is hosted, there is nothin
 
 ## Hosted MCP endpoint
 
-- **URL:** `https://ai-list.web.app/mcp`
+- **URL:** `https://ai-list.app/mcp`
 - **Transport:** Streamable HTTP (stateless)
 - **Tools:** 12, including list and item management and Israeli supermarket basket price comparison
 - **Registry name:** `io.github.eagami9/ailist` (see [`server.json`](server.json))
@@ -28,7 +28,7 @@ Access uses a personal API key. Creating a key requires an AIList Pro subscripti
    or, for clients that cannot set headers, as a query parameter:
 
    ```
-   https://ai-list.web.app/mcp?api_key=<your API key>
+   https://ai-list.app/mcp?api_key=<your API key>
    ```
 
 Keep your key private. Anyone holding it can read and change your lists.
@@ -42,7 +42,7 @@ Full step-by-step guides, including screenshots, are at **[ai-list.app/guides](h
 Add a remote MCP server pointing at the endpoint, with the Authorization header:
 
 ```bash
-claude mcp add --transport http ailist https://ai-list.web.app/mcp \
+claude mcp add --transport http ailist https://ai-list.app/mcp \
   --header "Authorization: Bearer <your API key>"
 ```
 
@@ -68,7 +68,7 @@ For any client that accepts a JSON MCP configuration with a remote server:
 {
   "mcpServers": {
     "ailist": {
-      "url": "https://ai-list.web.app/mcp",
+      "url": "https://ai-list.app/mcp",
       "headers": {
         "Authorization": "Bearer <your API key>"
       }
